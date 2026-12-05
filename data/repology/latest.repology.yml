@@ -1,3 +1,50 @@
+- repo: nix_stable_24_11
+  srcname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: Jsonnet package manager
+  maintainers:
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: Jsonnet package manager
+  maintainers:
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: Jsonnet package manager
+  maintainers:
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
+- repo: macports
+  srcname: devel/jsonnet-bundler
+  binname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: A jsonnet package manager
+  maintainers:
+    - nomaintainer@macports.org
+  licenses:
+    - Apache-2
+  categories:
+    - devel
 - repo: alpine_edge
   subrepo: testing
   srcname: jsonnet-bundler
@@ -83,20 +130,6 @@
   origversion: null
   status: rolling
   summary: Package manager for Jsonnet
-- repo: macports
-  srcname: devel/jsonnet-bundler
-  binname: jsonnet-bundler
-  visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: A jsonnet package manager
-  maintainers:
-    - nomaintainer@macports.org
-  licenses:
-    - Apache-2
-  categories:
-    - devel
 - repo: nix_stable_24_05
   srcname: jsonnet-bundler
   visiblename: jsonnet-bundler
@@ -108,40 +141,18 @@
     - florian@florianstroeger.com
   licenses:
     - Apache-2.0
-- repo: nix_stable_24_11
-  srcname: jsonnet-bundler
-  visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: Jsonnet package manager
-  maintainers:
-    - florian@florianstroeger.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: jsonnet-bundler
-  visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: Jsonnet package manager
-  maintainers:
-    - florian@florianstroeger.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: jsonnet-bundler
-  visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: Jsonnet package manager
-  maintainers:
-    - florian@florianstroeger.com
-  licenses:
-    - Apache-2.0
 - repo: nix_stable_26_05
+  srcname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: newest
+  summary: Jsonnet package manager
+  maintainers:
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_26_11
   srcname: jsonnet-bundler
   visiblename: jsonnet-bundler
   version: 0.6.0
