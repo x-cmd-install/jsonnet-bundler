@@ -14,11 +14,11 @@ x install jsonnet-bundler
 
 ## Code insight
 
-Total: **165,762** lines of code across **411** files in the top 5 languages.
+Total: **166,205** lines of code across **415** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 162,733 | 18,951 | 18,167 | 380 |
+| Go | 163,176 | 19,075 | 18,230 | 384 |
 | AssemblyGAS | 1,924 | 235 | 828 | 22 |
 | Sh | 953 | 48 | 44 | 6 |
 | Makefile | 77 | 4 | 25 | 2 |
@@ -41,39 +41,40 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.6.0` (2024-08-23)
-- **Last commit**: 2025-10-02
-- **Assets in release**: 6
+- **Latest**: `v0.6.1` (2026-12-21)
+- **Last commit**: 2026-12-21
+- **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 582 · **Forks**: 80 · **Open issues**: 112 · **Contributors**: 24
+- **Stars**: 582 · **Forks**: 83 · **Open issues**: 113 · **Contributors**: 24
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 68 · **Open PRs**: 14 · **Closed issues**: 67 · **Open issues**: 45 · **Commits**: 211
+- **Releases**: 7 · **Merged PRs**: 69 · **Open PRs**: 15 · **Closed issues**: 67 · **Open issues**: 46 · **Commits**: 216
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-22 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-26 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last720d | 2024-12-31 | 0 | 1 | 4 | 1 | 3 | 2 |
+| 30d | 2026-11-22 | 1 | 1 | 1 | 0 | 1 | 3 |
+| last60d | 2026-10-23 | 1 | 1 | 1 | 0 | 1 | 3 |
+| 90d | 2026-09-23 | 1 | 1 | 1 | 0 | 1 | 3 |
+| last180d | 2026-06-25 | 1 | 1 | 1 | 0 | 1 | 3 |
+| 360d | 2025-12-27 | 1 | 1 | 3 | 0 | 2 | 3 |
+| last720d | 2025-01-01 | 1 | 2 | 5 | 1 | 4 | 7 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [jb-darwin-amd64](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.0/jb-darwin-amd64) | 7.6 MiB | `native/darwin/x64` |
-| [jb-darwin-arm64](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.0/jb-darwin-arm64) | 7.3 MiB | `native/darwin/arm64` |
-| [jb-linux-amd64](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.0/jb-linux-amd64) | 7.4 MiB | `native/linux/x64` |
-| [jb-linux-arm](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.0/jb-linux-arm) | 7.2 MiB | `native/linux/arm` |
-| [jb-linux-arm64](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.0/jb-linux-arm64) | 7.2 MiB | `native/linux/arm64` |
-| [jb-windows-amd64.exe](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.0/jb-windows-amd64.exe) | 7.7 MiB | `native/win/x64` |
+| [jb-darwin-amd64](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-darwin-amd64) | 9.1 MiB | `native/darwin/x64` |
+| [jb-darwin-arm64](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-darwin-arm64) | 8.4 MiB | `native/darwin/arm64` |
+| [jb-linux-amd64](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-linux-amd64) | 8.9 MiB | `native/linux/x64` |
+| [jb-linux-arm](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-linux-arm) | 8.7 MiB | `native/linux/arm` |
+| [jb-linux-arm64](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-linux-arm64) | 8.2 MiB | `native/linux/arm64` |
+| [jb-windows-amd64.exe](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-windows-amd64.exe) | 9.2 MiB | `native/win/x64` |
+| [SHA256SUMS](https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/SHA256SUMS) | 492 B | `other` |
 
 ## Improve this data
 
@@ -84,4 +85,4 @@ Install metadata for jsonnet-bundler lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:04:56Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:58:20Z._
