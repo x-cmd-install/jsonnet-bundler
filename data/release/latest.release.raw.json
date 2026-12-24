@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 9493616,
       "digest": "sha256:df58afc702aeaa92187af30136890c121d19eaeaff5994f86e9b13ac7eacd039",
-      "download_count": 8,
+      "download_count": 11,
       "created_at": "2026-12-21T18:14:33Z",
       "updated_at": "2026-12-21T18:14:35Z",
       "browser_download_url": "https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 8849138,
       "digest": "sha256:ee51cf04e75ca5bd67e0ab980f480aa32bbc634f104e3704fcdb2e0df7cc818b",
-      "download_count": 16,
+      "download_count": 24,
       "created_at": "2026-12-21T18:14:33Z",
       "updated_at": "2026-12-21T18:14:35Z",
       "browser_download_url": "https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-darwin-arm64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 9310368,
       "digest": "sha256:ae7ed05078a9ec163b3779458f758f052887df1d857b28e655d451059217c968",
-      "download_count": 538,
+      "download_count": 965,
       "created_at": "2026-12-21T18:14:33Z",
       "updated_at": "2026-12-21T18:14:36Z",
       "browser_download_url": "https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-linux-amd64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 9109664,
       "digest": "sha256:f66e2da91f0ef864f1ad75f95b17d382bcb5cd7b4f9f3b832b707e9309ef90d0",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-21T18:14:33Z",
       "updated_at": "2026-12-21T18:14:35Z",
       "browser_download_url": "https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-linux-arm"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 8585376,
       "digest": "sha256:72b2ea6cff026f02f6f0a2aeed6905733f7c77a2c17dd4ba70f38ab77e38d71d",
-      "download_count": 72,
+      "download_count": 116,
       "created_at": "2026-12-21T18:14:33Z",
       "updated_at": "2026-12-21T18:14:35Z",
       "browser_download_url": "https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-linux-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 9646080,
       "digest": "sha256:9f5559c7fc25592099e856b29684e3a6c83eb134b359eb46000fd902ef6a4385",
-      "download_count": 11,
+      "download_count": 16,
       "created_at": "2026-12-21T18:14:35Z",
       "updated_at": "2026-12-21T18:14:37Z",
       "browser_download_url": "https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/jb-windows-amd64.exe"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 492,
       "digest": "sha256:8be601b394874ba5ce54d18a5944e958342df39f56ab59c237829fcac9ec7ae0",
-      "download_count": 10,
+      "download_count": 15,
       "created_at": "2026-12-21T18:14:35Z",
       "updated_at": "2026-12-21T18:14:36Z",
       "browser_download_url": "https://github.com/jsonnet-bundler/jsonnet-bundler/releases/download/v0.6.1/SHA256SUMS"
