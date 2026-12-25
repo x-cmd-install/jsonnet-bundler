@@ -1,50 +1,3 @@
-- repo: nix_stable_24_11
-  srcname: jsonnet-bundler
-  visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: Jsonnet package manager
-  maintainers:
-    - florian@florianstroeger.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_05
-  srcname: jsonnet-bundler
-  visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: Jsonnet package manager
-  maintainers:
-    - florian@florianstroeger.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_25_11
-  srcname: jsonnet-bundler
-  visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: Jsonnet package manager
-  maintainers:
-    - florian@florianstroeger.com
-  licenses:
-    - Apache-2.0
-- repo: macports
-  srcname: devel/jsonnet-bundler
-  binname: jsonnet-bundler
-  visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: null
-  status: newest
-  summary: A jsonnet package manager
-  maintainers:
-    - nomaintainer@macports.org
-  licenses:
-    - Apache-2
-  categories:
-    - devel
 - repo: alpine_edge
   subrepo: testing
   srcname: jsonnet-bundler
@@ -52,7 +5,7 @@
   visiblename: jsonnet-bundler
   version: 0.6.0
   origversion: 0.6.0-r17
-  status: newest
+  status: outdated
   summary: Jsonnet package manager
   maintainers:
     - folliekazetani@protonmail.com
@@ -80,8 +33,8 @@
     - jsonnet-bundler
     - jsonnet-bundler-debuginfo
   visiblename: jsonnet-bundler
-  version: 0.6.0
-  origversion: 0.6.0-alt1
+  version: 0.6.1
+  origversion: 0.6.1-alt1
   status: newest
   summary: A jsonnet package manager.
   maintainers:
@@ -96,7 +49,7 @@
   visiblename: jsonnet-bundler
   version: 0.6.0
   origversion: 0.6.0-1
-  status: newest
+  status: outdated
   summary: jsonnet package manager
   maintainers:
     - drgrove@aur
@@ -106,8 +59,8 @@
   srcname: jsonnet-bundler-bin
   binname: jsonnet-bundler-bin
   visiblename: jsonnet-bundler-bin
-  version: 0.6.0
-  origversion: 0.6.0-2
+  version: 0.6.1
+  origversion: 0.6.1-1
   status: newest
   summary: jsonnet package manager
   maintainers:
@@ -119,7 +72,7 @@
 - repo: homebrew
   srcname: jsonnet-bundler
   visiblename: jsonnet-bundler
-  version: 0.6.0
+  version: 0.6.1
   origversion: null
   status: newest
   summary: Package manager for Jsonnet
@@ -130,6 +83,20 @@
   origversion: null
   status: rolling
   summary: Package manager for Jsonnet
+- repo: macports
+  srcname: devel/jsonnet-bundler
+  binname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: outdated
+  summary: A jsonnet package manager
+  maintainers:
+    - nomaintainer@macports.org
+  licenses:
+    - Apache-2
+  categories:
+    - devel
 - repo: nix_stable_24_05
   srcname: jsonnet-bundler
   visiblename: jsonnet-bundler
@@ -141,12 +108,45 @@
     - florian@florianstroeger.com
   licenses:
     - Apache-2.0
+- repo: nix_stable_24_11
+  srcname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: outdated
+  summary: Jsonnet package manager
+  maintainers:
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_05
+  srcname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: outdated
+  summary: Jsonnet package manager
+  maintainers:
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
+- repo: nix_stable_25_11
+  srcname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: null
+  status: outdated
+  summary: Jsonnet package manager
+  maintainers:
+    - florian@florianstroeger.com
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_26_05
   srcname: jsonnet-bundler
   visiblename: jsonnet-bundler
   version: 0.6.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Jsonnet package manager
   maintainers:
     - florian@florianstroeger.com
@@ -157,7 +157,7 @@
   visiblename: jsonnet-bundler
   version: 0.6.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Jsonnet package manager
   maintainers:
     - florian@florianstroeger.com
@@ -168,7 +168,7 @@
   visiblename: jsonnet-bundler
   version: 0.6.0
   origversion: null
-  status: newest
+  status: outdated
   summary: Jsonnet package manager
   maintainers:
     - florian@florianstroeger.com
@@ -180,7 +180,33 @@
   visiblename: jsonnet-bundler-bin
   version: 0.6.0
   origversion: 0.6.0-1
-  status: newest
+  status: outdated
   summary: Jsonnet package manager
   maintainers:
     - git@faessler.sh
+- repo: vaur
+  srcname: jsonnet-bundler
+  binname: jsonnet-bundler
+  visiblename: jsonnet-bundler
+  version: 0.6.0
+  origversion: 0.6.0-1
+  status: outdated
+  summary: jsonnet package manager
+  maintainers:
+    - drgrove@aur
+  licenses:
+    - Apache
+- repo: vaur
+  srcname: jsonnet-bundler-bin
+  binname: jsonnet-bundler-bin
+  visiblename: jsonnet-bundler-bin
+  version: 0.6.1
+  origversion: 0.6.1-1
+  status: newest
+  summary: jsonnet package manager
+  maintainers:
+    - tongpu@aur
+    - eyenx@aur
+    - metalmatze@aur
+  licenses:
+    - Apache-2.0
